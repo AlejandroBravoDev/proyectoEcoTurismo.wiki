@@ -42,3 +42,12 @@ El sistema está compuesto por los siguientes componentes:
 
 En esta sección se presentan los diagramas que describen la estructura y funcionamiento general de la plataforma EcoTurismoRisaralda.
 
+### Diagrama de casos de uso
+
+El diagrama de casos de uso describe las funcionalidades principales de la plataforma EcoTurismoRisaralda y la interacción entre los actores del sistema, que corresponden al turista/usuario y al administrador.
+
+<img width="953" height="667" alt="diagrama casos de uso" src="https://github.com/user-attachments/assets/baa85a1f-c660-45a7-9fcd-a2120dc467bf" />
+
+
+
+
