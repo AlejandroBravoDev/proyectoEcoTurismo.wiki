@@ -37,3 +37,8 @@ El sistema está compuesto por los siguientes componentes:
 - Frontend: Aplicación web con enfoque React.
 - Backend: Servicio backend para la gestión del sistema.
 - Base de datos: Sistema de gestión de base de datos relacional.
+
+## Diagramas del sistema
+
+En esta sección se presentan los diagramas que describen la estructura y funcionamiento general de la plataforma EcoTurismoRisaralda.
+
