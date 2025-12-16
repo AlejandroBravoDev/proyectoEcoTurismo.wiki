@@ -48,6 +48,27 @@ El diagrama de casos de uso describe las funcionalidades principales de la plata
 
 <img width="953" height="667" alt="diagrama casos de uso" src="https://github.com/user-attachments/assets/baa85a1f-c660-45a7-9fcd-a2120dc467bf" />
 
+### Diagrama de arquitectura del sistema
 
+El diagrama de arquitectura del sistema muestra la estructura general de la plataforma EcoTurismoRisaralda, evidenciando la comunicación entre el frontend desarrollado en React, el backend basado en una API REST y la base de datos relacional.
 
+<img width="512" height="603" alt="Diagrama de Arquitectura del Sistema" src="https://github.com/user-attachments/assets/391fa364-36f8-4f5a-b491-0a4f3a0ff942" />
+
+### Diagrama de clases
+
+El diagrama de clases representa la estructura lógica del sistema EcoTurismoRisaralda, mostrando las clases principales, sus atributos, métodos básicos y las relaciones existentes entre ellas.
+
+<img width="835" height="772" alt="Diagrama de Clases" src="https://github.com/user-attachments/assets/4575ae26-67db-4c21-bc8c-d49ba576db93" />
+
+### Diagrama de despliegue
+
+El diagrama de despliegue muestra la distribución física de la plataforma EcoTurismoRisaralda, indicando cómo los usuarios acceden al sistema a través de un navegador web, la ejecución del frontend y backend en un servidor de aplicaciones y la conexión con el servidor de base de datos.
+
+<img width="842" height="281" alt="Diagrama de Despliegue" src="https://github.com/user-attachments/assets/928d2593-d109-4fa6-bb7b-9fed926590d2" />
+
+### Diagrama de secuencia
+
+El diagrama de secuencia representa el flujo de interacción entre el usuario, el frontend, el backend y la base de datos durante la consulta de información en la plataforma EcoTurismoRisaralda.
+
+<img width="837" height="425" alt="Diagrama de Secuencia" src="https://github.com/user-attachments/assets/0366d705-a6c3-4670-a6f4-0cb7a34b04d5" />
 
