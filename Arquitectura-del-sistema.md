@@ -58,7 +58,7 @@ El diagrama de arquitectura del sistema muestra la estructura general de la plat
 
 El diagrama de clases representa la estructura lógica del sistema EcoTurismoRisaralda, mostrando las clases principales, sus atributos, métodos básicos y las relaciones existentes entre ellas.
 
-<img width="835" height="772" alt="Diagrama de Clases" src="https://github.com/user-attachments/assets/4575ae26-67db-4c21-bc8c-d49ba576db93" />
+![WhatsApp Image 2026-02-17 at 10 41 41 AM](https://github.com/user-attachments/assets/e7197503-9d2f-4e72-b070-8ca2c282ab9d)
 
 ### Diagrama de despliegue
 
