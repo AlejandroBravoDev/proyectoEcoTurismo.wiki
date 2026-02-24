@@ -7,7 +7,7 @@ es un proyecto formativo académico enfocado en el desarrollo de una plataforma 
 
 ## Descripción general
 
-La plataforma centraliza información sobre lugares ecoturísticos, hospedajes ecoturísticos y actividades turísticas sostenibles disponibles en los diferentes municipios del departamento.
+La plataforma centraliza información sobre lugares ecoturísticos y hospedajes ecoturísticos sostenibles disponibles en los diferentes municipios del departamento.
 
 ## Objetivo general
 
