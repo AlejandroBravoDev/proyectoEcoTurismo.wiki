@@ -1,6 +1,6 @@
 ## Historias de Usuario – EcoTurismoRisaralda
 
-### Turista / Usuario
+### Usuario
 
 | ID    | Historia de Usuario | Criterios de Aceptación |
 |-------|--------------------|--------------------------|
