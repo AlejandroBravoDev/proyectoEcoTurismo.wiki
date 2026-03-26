@@ -59,7 +59,7 @@ Usuario (Navegador)
 
 | Capa | Tecnología |
 |------|-----------|
-| Frontend | React (JavaScript) |
+| Frontend | React |
 | Backend | Laravel (PHP) |
 | Base de datos | MySQL |
 | Comunicación | API REST — HTTP/HTTPS — JSON |
