@@ -22,16 +22,16 @@ Las pruebas fueron ejecutadas de forma manual, simulando el flujo real de uso po
 
 | ID | Funcionalidad | Entrada | Resultado esperado | Resultado obtenido |
 |----|---------------|---------|--------------------|--------------------|
-| CP-01 | Registro de usuario | Datos válidos | Cuenta creada exitosamente | ✅ Correcto |
-| CP-02 | Inicio de sesión | Credenciales válidas | Acceso al sistema | ✅ Correcto |
-| CP-03 | Inicio de sesión | Credenciales incorrectas | Mensaje de error | ✅ Correcto |
-| CP-04 | Consulta de lugares | — | Listado de lugares visible | ✅ Correcto |
-| CP-05 | Filtrar por municipio | Municipio seleccionado | Resultados filtrados | ✅ Correcto |
-| CP-06 | Crear lugar (Admin) | Datos válidos | Lugar registrado | ✅ Correcto |
-| CP-07 | Eliminar lugar (Admin) | ID válido | Lugar eliminado | ✅ Correcto |
-| CP-08 | Comentar en un lugar | Usuario autenticado + texto | Comentario publicado | ✅ Correcto |
-| CP-09 | Agregar a favoritos | Usuario autenticado | Lugar en favoritos | ✅ Correcto |
-| CP-10 | Cerrar sesión | — | Sesión finalizada | ✅ Correcto |
+| CP-01 | Registro de usuario | Datos válidos | Cuenta creada exitosamente | Correcto |
+| CP-02 | Inicio de sesión | Credenciales válidas | Acceso al sistema | Correcto |
+| CP-03 | Inicio de sesión | Credenciales incorrectas | Mensaje de error | Correcto |
+| CP-04 | Consulta de lugares | — | Listado de lugares visible | Correcto |
+| CP-05 | Filtrar por municipio | Municipio seleccionado | Resultados filtrados | Correcto |
+| CP-06 | Crear lugar (Admin) | Datos válidos | Lugar registrado | Correcto |
+| CP-07 | Eliminar lugar (Admin) | ID válido | Lugar eliminado | Correcto |
+| CP-08 | Comentar en un lugar | Usuario autenticado + texto | Comentario publicado | Correcto |
+| CP-09 | Agregar a favoritos | Usuario autenticado | Lugar en favoritos | Correcto |
+| CP-10 | Cerrar sesión | — | Sesión finalizada | Correcto |
 
 ---
 
