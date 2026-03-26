@@ -1,42 +1,70 @@
-# Arquitectura del sistema
+## Arquitectura del sistema
 
-## Estilo arquitectónico
+### Estilo arquitectónico
 
-La plataforma EcoTurismoRisaralda utiliza una arquitectura basada en aplicaciones web, separando las responsabilidades entre el frontend, el backend y la base de datos. Este enfoque permite una mejor organización del sistema y facilita su mantenimiento y escalabilidad.
+La plataforma EcoTurismoRisaralda utiliza una **arquitectura cliente-servidor desacoplada**, separando el frontend del backend en repositorios y proyectos independientes. Esta separación permite escalar, mantener y desplegar cada componente de forma autónoma.
 
-## Componentes principales
+La comunicación entre el frontend y el backend se realiza a través de una **API REST**, intercambiando datos en formato **JSON** mediante el protocolo **HTTP/HTTPS**.
 
-El sistema está compuesto por los siguientes componentes:
+---
 
-### Frontend
-- Interfaz web desarrollada bajo el enfoque React.
-- Permite a los usuarios interactuar con la plataforma.
-- Consume los servicios expuestos por el backend.
+### Componentes principales
 
-### Backend
-- Encargado de la lógica del negocio.
-- Gestiona la autenticación de usuarios y roles.
-- Procesa las solicitudes del frontend.
-- Se comunica con la base de datos.
+#### Frontend
 
-### Base de datos
-- Almacena la información del sistema.
-- Guarda datos de usuarios, lugares ecoturísticos, hospedajes y actividades.
+- Aplicación web desarrollada con **React**.
+- Permite a los usuarios interactuar con la plataforma de forma visual e intuitiva.
+- Consume los servicios expuestos por la API REST del backend.
+- Desplegado de forma independiente.
 
-## Flujo general del sistema
+#### Backend
 
-1. El usuario accede a la plataforma desde el navegador.
-2. El frontend envía las solicitudes al backend.
-3. El backend procesa la información y consulta la base de datos.
-4. La base de datos retorna los datos al backend.
-5. El backend responde al frontend.
-6. El frontend muestra la información al usuario.
+- Desarrollado con el framework **Laravel (PHP)**.
+- Gestiona la lógica de negocio, autenticación y roles.
+- Expone endpoints REST consumidos por el frontend.
+- Se comunica con la base de datos relacional.
 
-## Tecnologías utilizadas
+#### Base de datos
 
-- Frontend: Aplicación web con enfoque React.
-- Backend: Servicio backend para la gestión del sistema.
-- Base de datos: Sistema de gestión de base de datos relacional.
+- Sistema de gestión de base de datos **MySQL**.
+- Almacena usuarios, lugares ecoturísticos, hospedajes, reseñas y favoritos.
+
+---
+
+### Flujo general del sistema
+
+```
+Usuario (Navegador)
+       │
+       ▼
+  [Frontend React]
+       │  HTTP/HTTPS (JSON)
+       ▼
+  [Backend Laravel — API REST]
+       │  Consultas SQL
+       ▼
+  [Base de datos MySQL]
+```
+
+1. El usuario accede a la plataforma desde su navegador.
+2. El frontend realiza solicitudes HTTP a la API del backend.
+3. El backend procesa la solicitud, aplica la lógica de negocio y consulta la base de datos.
+4. La base de datos retorna los datos solicitados.
+5. El backend responde al frontend con datos en formato JSON.
+6. El frontend renderiza la información al usuario.
+
+---
+
+### Tecnologías utilizadas
+
+| Capa | Tecnología |
+|------|-----------|
+| Frontend | React (JavaScript) |
+| Backend | Laravel (PHP) |
+| Base de datos | MySQL |
+| Comunicación | API REST — HTTP/HTTPS — JSON |
+
+---
 
 ## Diagramas del sistema
 
