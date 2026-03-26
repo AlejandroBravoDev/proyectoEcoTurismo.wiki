@@ -1,37 +1,41 @@
-# Uso del sistema
+## Uso del sistema
 
-Esta sección describe el uso general de la plataforma EcoTurismoRisaralda desde la perspectiva de los diferentes usuarios del sistema.
+### Acceso a la plataforma
 
----
-
-## Uso del sistema – Turista / Usuario
-
-1. El usuario accede a la plataforma desde un navegador web.
-2. Puede registrarse o iniciar sesión en el sistema.
-3. Consulta los lugares ecoturísticos disponibles en Risaralda.
-4. Visualiza hospedajes ecoturísticos.
-5. Filtra la información por municipio.
-6. Visualiza el detalle de cada lugar o hospedaje.
-7. Puede comentar y dejar su experiencia en cada hospedaje o lugar que visite.
-8. puede guardar el lugar que fue de su agrado en la sesión de favoritos.
-9. Cierra sesión al finalizar el uso del sistema.
+La plataforma puede accederse en: [https://ecoturismorisaralda.alejandrobravo.xyz](https://ecoturismorisaralda.alejandrobravo.xyz)
 
 ---
 
-## Uso del sistema – Administrador
+### Uso del sistema — Usuario
 
-1. El administrador accede a la plataforma mediante autenticación.
-2. Inicia sesión con credenciales autorizadas.
-3. Gestiona los usuarios del sistema.
-4. Registra, edita y elimina lugares ecoturísticos.
-5. Administra hospedajes ecoturísticos.
-6. Mantiene actualizada la información de la plataforma.
-7. Cierra sesión al finalizar la administración.
+1. Acceder a la plataforma desde un navegador web.
+2. Registrarse o iniciar sesión en el sistema.
+3. Explorar los lugares ecoturísticos disponibles en Risaralda.
+4. Consultar hospedajes ecoturísticos sostenibles.
+5. Filtrar la información por municipio para encontrar opciones específicas.
+6. Acceder al detalle de cada lugar u hospedaje.
+7. Dejar comentarios y reseñas sobre los lugares visitados.
+8. Guardar lugares de interés en la sección de favoritos.
+9. Cerrar sesión al finalizar el uso del sistema.
 
 ---
 
-## Consideraciones generales
+### Uso del sistema — Administrador
 
-- El acceso a funcionalidades depende del rol del usuario.
-- La información es administrada exclusivamente por el rol administrador.
-- La plataforma está diseñada para ser intuitiva y de fácil uso.
+1. Ingresar a la plataforma y autenticarse con credenciales de administrador.
+2. Acceder al panel de administración.
+3. Registrar, editar y eliminar lugares ecoturísticos.
+4. Administrar hospedajes ecoturísticos y sus detalles.
+5. Mantener actualizada la información general de la plataforma.
+7. Cerrar sesión al finalizar la administración.
+
+---
+
+### Consideraciones generales
+
+- El acceso a funcionalidades depende del **rol** asignado al usuario.
+- La gestión y modificación del contenido es responsabilidad exclusiva del **rol administrador**.
+- Los usuarios no autenticados pueden consultar la información pública de la plataforma.
+- La plataforma está diseñada para ser intuitiva, accesible y de fácil uso desde cualquier navegador.
+
+---
