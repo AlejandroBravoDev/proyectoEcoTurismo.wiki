@@ -1,33 +1,37 @@
-# Resultados del experimento
+## Resultados del experimento
 
-Esta sección presenta los resultados obtenidos durante el desarrollo y uso de la plataforma EcoTurismoRisaralda como parte del proyecto formativo académico.
+### Resultados obtenidos
 
----
+El desarrollo de la plataforma EcoTurismoRisaralda arrojó los siguientes resultados:
 
-## Resultados obtenidos
-
-- Se desarrolló una plataforma web funcional para la promoción del ecoturismo en Risaralda.
-- Se logró centralizar información sobre lugares ecoturísticos y hospedajes ecoturísticos.
-- Se implementó un sistema de autenticación con roles de usuario y administrador.
-- La plataforma permite la consulta de información por parte de los turistas y la gestión de contenido por parte del administrador.
-
----
-
-## Evaluación del sistema
-
-- El sistema cumple con los objetivos planteados al inicio del proyecto.
-- Las funcionalidades principales operan correctamente.
-- La plataforma presenta una interfaz clara y comprensible para los usuarios.
+- Se desarrolló y desplegó una plataforma web funcional para la promoción del ecoturismo en Risaralda.
+- Se centralizó información sobre lugares ecoturísticos, hospedajes y actividades de los 14 municipios del departamento.
+- Se implementó un sistema de autenticación con roles diferenciados (administrador y usuario).
+- La plataforma permite la consulta pública de información y la gestión completa del contenido por parte del administrador.
+- Se añadieron funcionalidades de interacción para los usuarios: reseñas y favoritos.
+- El sistema fue desplegado exitosamente en producción y es accesible en [https://ecoturismorisaralda.alejandrobravo.xyz](https://ecoturismorisaralda.alejandrobravo.xyz).
 
 ---
 
-## Limitaciones encontradas
+### Evaluación del sistema
 
-- El proyecto tiene un alcance académico, por lo que algunas funcionalidades avanzadas no fueron implementadas.
-- El sistema puede ser mejorado en aspectos de rendimiento y seguridad.
+| Criterio | Estado |
+|----------|--------|
+| Cumplimiento de objetivos | Logrado |
+| Funcionalidades principales operativas | Verificado |
+| Interfaz clara e intuitiva | Logrado |
+| Autenticación y control de acceso por roles | Implementado |
+| Despliegue en producción | Activo |
 
 ---
 
-## Conclusiones
+### Limitaciones encontradas
 
-El desarrollo de la plataforma EcoTurismoRisaralda permitió aplicar los conocimientos adquiridos durante el proceso formativo, obteniendo como resultado un sistema funcional que cumple con los objetivos propuestos y aporta a la promoción del ecoturismo en el departamento de Risaralda.
+- El proyecto tiene un alcance académico, por lo que algunas funcionalidades avanzadas (pagos, reservas en línea, notificaciones) no fueron implementadas en esta versión.
+- El sistema puede mejorar en aspectos de rendimiento, seguridad avanzada y experiencia de usuario en versiones futuras.
+
+---
+
+### Conclusiones
+
+El desarrollo de la plataforma EcoTurismoRisaralda permitió aplicar e integrar los conocimientos adquiridos durante el proceso formativo en áreas como desarrollo web, arquitectura de software, bases de datos y despliegue de aplicaciones. El resultado es un sistema funcional, desplegado y accesible, que cumple con los objetivos propuestos y aporta a la visibilidad y promoción del ecoturismo en el departamento de Risaralda.
