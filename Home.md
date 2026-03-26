@@ -13,15 +13,15 @@ Los turistas pueden explorar opciones ecoturísticas disponibles, guardar sus fa
 
 | Rol | Descripción |
 |-----|-------------|
-| **Turista / Usuario** | Explora lugares, hospedajes y actividades. Puede registrarse, comentar y guardar favoritos. |
-| **Administrador** | Gestiona toda la información del sistema: usuarios, lugares, hospedajes y actividades. |
+| **Turista / Usuario** | Explora lugares y hospedajes. Puede registrarse, comentar y guardar favoritos. |
+| **Administrador** | Gestiona toda la información del sistema: usuarios, lugares y hospedajes. |
 
 ### Autenticación
 
 El sistema implementa autenticación basada en roles:
 
 - **Administrador** — acceso completo al panel de gestión.
-- **Usuario (Turista)** — acceso a funcionalidades de consulta e interacción.
+- **Usuario** — acceso a funcionalidades de consulta e interacción.
 
 ---
 
