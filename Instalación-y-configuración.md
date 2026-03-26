@@ -1,141 +1,150 @@
-# Instalación y Ejecución del Proyecto
-## Ecoturismo Risaralda
+## Instalación y configuración
 
-El proyecto Ecoturismo Risaralda está dividido en dos componentes principales:
-
-- **Backend:** desarrollado en Laravel (carpeta `backend`)
-- **Frontend:** desarrollado en React (carpeta `front/react`)
-
-Ambos componentes funcionan de manera independiente y deben ejecutarse simultáneamente en dos terminales diferentes para que el sistema opere correctamente.
+> Esta guía es para ejecución **local** en ambiente de desarrollo. El proyecto ya se encuentra desplegado en producción en [https://ecoturismorisaralda.alejandrobravo.xyz](https://ecoturismorisaralda.alejandrobravo.xyz).
 
 ---
 
-## 1. Requisitos Previos
+### Requisitos previos
 
-Antes de instalar y ejecutar el proyecto, es necesario tener instalado en el equipo:
+Antes de comenzar, asegúrese de tener instalado en su equipo:
 
-- PHP
-- Composer
-- Node.js
-- npm
-- MySQL o el gestor de base de datos configurado en el proyecto
-
----
-
-## 2. Instalación del Proyecto
-
-Este proceso se realiza una sola vez, cuando se clona el proyecto por primera vez o cuando se eliminan las dependencias.
+| Herramienta | Versión recomendada |
+|-------------|---------------------|
+| PHP | >= 8.2 |
+| Composer | >= 2.x |
+| Node.js | >= 18.x |
+| npm | >= 9.x |
+| MySQL | >= 8.x |
 
 ---
 
-### 2.1 Instalación del Backend (Laravel)
+### 1. Clonar los repositorios
 
-1. Abrir una terminal en la raíz del proyecto.
-2. Ingresar a la carpeta del backend:
+El proyecto está dividido en dos repositorios independientes. Clónelos en su equipo local:
+
+```bash
+# Clonar el backend
+git clone [https://github.com/AlejandroBravoDev/ecoturismo-backend.git]
+
+# Clonar el frontend
+git clone [https://github.com/AlejandroBravoDev/ecoturismo-frontend.git]
+```
+
+---
+
+### 2. Configuración del Backend (Laravel)
+
+#### 2.1 Instalar dependencias
+
 ```bash
 cd backend
-```
-3. Instalar las dependencias de Laravel:
-```bash
 composer install
 ```
-4. Configurar el archivo de entorno:
+
+#### 2.2 Configurar el entorno
+
+Copie el archivo de ejemplo y genere la clave de la aplicación:
+
 ```bash
 cp .env.example .env
-```
-5. Generar la clave de la aplicación:
-```bash
 php artisan key:generate
 ```
-6. Configurar las variables de entorno en el archivo `.env`, especialmente las relacionadas con la base de datos.
-7. Ejecutar las migraciones:
+
+#### 2.3 Configurar el archivo `.env`
+
+Abra el archivo `.env` y configure las variables de base de datos:
+
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=ecoturismo
+DB_USERNAME=root
+DB_PASSWORD=su_contraseña
+```
+
+> También configure la URL del frontend en `FRONTEND_URL` y la URL de la API en `APP_URL` si es necesario.
+
+#### 2.4 Ejecutar las migraciones
+
 ```bash
 php artisan migrate
 ```
 
-Con esto el backend queda correctamente instalado.
+Si el proyecto incluye datos de ejemplo (seeders):
 
----
-
-### 2.2 Instalación del Frontend (React)
-
-En una nueva terminal (o después de finalizar el backend):
-
-1. Ingresar a la carpeta del frontend:
 ```bash
-cd frontend
-cd React
-```
-2. Instalar las dependencias del proyecto:
-```bash
-npm install
+php artisan
 ```
 
-Este comando descarga todas las librerías necesarias definidas en el archivo `package.json`.
+#### 2.5 Iniciar el servidor backend
 
-> **Para tener en cuenta**
-> El comando `npm install` (o `npm i`) se ejecuta únicamente:
-> - La primera vez que se clona el proyecto.
-> - Cuando se eliminan las carpetas `node_modules`.
-> - Cuando se agregan nuevas dependencias al proyecto.
->
-> No es necesario ejecutarlo cada vez que se inicia el sistema.
-
----
-
-## 3. Ejecución del Proyecto
-
-Para que el sistema funcione correctamente, se deben iniciar dos servidores en dos terminales diferentes.
-
----
-
-### 3.1 Ejecutar el Backend
-
-En la primera terminal:
 ```bash
-cd backend
 php artisan serve
 ```
 
-Esto iniciará el servidor de Laravel, normalmente en:
-```
-http://127.0.0.1:8000
-```
+El backend estará disponible en: `http://127.0.0.1:8000`
 
 ---
 
-### 3.2 Ejecutar el Frontend
+### 3. Configuración del Frontend (React)
 
-En la segunda terminal:
+#### 3.1 Instalar dependencias
+
 ```bash
 cd frontend
-cd React
+npm install
+```
+
+> `npm install` solo se ejecuta:
+> - La primera vez que se clona el proyecto.
+> - Cuando se eliminan las carpetas `node_modules`.
+> - Cuando se agregan nuevas dependencias al proyecto.
+
+#### 3.2 Configurar el entorno
+
+Si el proyecto incluye un archivo `.env`, configúrelo con la URL del backend:
+
+```env
+VITE_API_URL=http://127.0.0.1:8000/api
+```
+
+#### 3.3 Iniciar el servidor frontend
+
+```bash
 npm run dev
 ```
 
-Este comando iniciará el servidor de desarrollo de React, generalmente en:
-```
-http://localhost:5173
-```
+El frontend estará disponible en: `http://localhost:5173`
 
 ---
 
-## 4. Flujo de Ejecución Correcto
+### 4. Flujo de ejecución correcto
 
-El orden correcto para levantar el sistema es:
+Para que el sistema funcione correctamente, deben estar activos **dos servidores simultáneamente** en terminales separadas:
 
-1. Ejecutar el servidor del backend.
-2. Ejecutar el servidor del frontend.
-3. Acceder a la URL del frontend desde el navegador.
+```
+Terminal 1 (Backend)          Terminal 2 (Frontend)
+─────────────────────         ──────────────────────
+cd backend                    cd frontend
+php artisan serve             npm run dev
 
-El frontend consumirá automáticamente los servicios del backend siempre que ambos servidores estén activos.
+→ http://127.0.0.1:8000       → http://localhost:5173
+```
+
+**Orden recomendado:**
+
+1. Iniciar el servidor del backend.
+2. Iniciar el servidor del frontend.
+3. Abrir `http://localhost:5173` en el navegador.
 
 ---
 
-## 5. Consideraciones Importantes
+### 5. Consideraciones importantes
 
-- Ambos servidores deben estar ejecutándose al mismo tiempo.
-- Si uno de los dos se detiene, el sistema no funcionará correctamente.
-- Si ocurre un error relacionado con dependencias, verificar que se haya ejecutado correctamente:
-  - `composer install` en el backend.
-  - `npm install` en el frontend.
+- Si alguno de los dos servidores se detiene, el sistema no funcionará correctamente.
+- Si aparecen errores de dependencias, verifique que haya ejecutado `composer install` y `npm install`.
+- Si la base de datos no conecta, revise las variables `DB_*` en el archivo `.env` del backend.
+- En producción, el sistema ya está disponible en [https://ecoturismorisaralda.alejandrobravo.xyz](https://ecoturismorisaralda.alejandrobravo.xyz) — no es necesario ningún proceso de instalación para acceder a él.
+
+---
